@@ -1,1 +1,0 @@
-# The console application, BFS, DFS, and automated tests require no third-party packages.
